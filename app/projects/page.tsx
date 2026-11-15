@@ -48,6 +48,28 @@ const projects = [
     featured: true,
   },
   {
+    title: "Verdict Earth - Temperature Trend Detective",
+    description:
+      "Scientific climate trend investigation platform built for NASA Space Apps Challenge 2026. Analyzes NASA GISTEMP v4 surface anomalies and NASA POWER 2-meter air temperature records with robust OLS regression, Newey–West HAC intervals, and regional meteorological validation across 45 complete years of data.",
+    image: "/images/verdict_earth.png",
+    link: "https://verdict-earth.vercel.app/",
+    demoLink: "https://docs.google.com/presentation/d/1nxiHiEKXyFdAbAgF_w0x5Z8SK9jW3l2A-rrIiq2SyAI/edit?usp=sharing",
+    category: "tools",
+    tags: ["Next.js", "NASA APIs", "Python", "Scientific Computing", "Data Analytics"],
+    featured: true,
+  },
+  {
+    title: "Web Radar - Autonomous Web Intelligence",
+    description:
+      "Autonomous web intelligence system built for WeMakeDevs into the Scrape-Verse. Powered by Bright Data Scraper Studio, Groq AI routing, and FastAPI. Turns user intent into persistent structured Watches with deterministic change detection, semantic anomaly alerts, and self-healing scraper repair.",
+    image: "/images/web_radar.png",
+    link: "https://web-radar-six.vercel.app",
+    demoLink: "https://www.youtube.com/watch?v=hxbmdgW1A4I",
+    category: "web-app",
+    tags: ["Bright Data", "FastAPI", "Next.js", "Neon Postgres", "Groq AI"],
+    featured: true,
+  },
+  {
     title: "WEBXES LLC - High-Performance US-Based Agency",
     description:
       "WEBXES is a modern web design & development partner that build scalable websites, ecommerce platforms, and apps.",
