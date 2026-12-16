@@ -186,6 +186,7 @@ export default function Home() {
                     src="/images/pfp.png"
                     alt="Muhammad Haris Awan"
                     fill
+                    sizes="(max-width: 768px) 256px, (max-width: 1024px) 320px, 384px"
                     className="object-cover"
                     priority
                   />
@@ -367,6 +368,7 @@ export default function Home() {
                     src={project.image}
                     alt={project.title}
                     fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                     className="object-cover transition-transform duration-500 group-hover:scale-110"
                   />
                 </div>

@@ -186,29 +186,56 @@ export default function About() {
           </div>
 
           {/* Profile Section */}
-          <div className="flex flex-col lg:flex-row items-center lg:items-start gap-12 lg:gap-20">
-            {/* Image */}
-            <div className="relative">
-              <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-3xl overflow-hidden">
-                <Image
-                  src="/images/haris.jpg"
-                  alt="Muhammad Haris Awan"
-                  fill
-                  className="object-cover"
-                  priority
-                />
-                {/* Overlay gradient */}
-                <div className="absolute inset-0 bg-gradient-to-t from-[var(--background)]/80 to-transparent" />
+          <div className="grid grid-cols-1 items-start gap-y-8 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-x-10 lg:gap-x-16">
+            {/* Primary Portrait */}
+            <div className="contents md:col-start-1 md:row-span-2 md:flex md:flex-col md:gap-6">
+              <div className="order-1 flex justify-center md:order-none md:justify-start">
+              <div className="relative w-full max-w-[280px] sm:max-w-[320px] lg:max-w-[380px]">
+                <div className="relative aspect-[4/5] w-full rounded-3xl overflow-hidden">
+                  <Image
+                    src="/images/1.jpg"
+                    alt="Muhammad Haris Awan — Full-Stack AI Engineer"
+                    fill
+                    sizes="(max-width: 640px) 280px, (max-width: 1024px) 320px, 380px"
+                    className="object-cover object-top"
+                    priority
+                  />
+                  {/* Overlay gradient */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-[var(--background)]/75 via-transparent to-transparent" />
+                </div>
+                {/* Decorative border */}
+                <div className="absolute -inset-2 rounded-3xl border-2 border-cyan-500/30 -z-10" />
+                <div className="absolute -inset-4 rounded-3xl border border-cyan-500/20 -z-20 hidden sm:block" />
+                {/* Background glow */}
+                <div className="absolute -inset-8 bg-gradient-to-br from-cyan-500/20 to-teal-500/20 rounded-3xl blur-3xl -z-30" />
               </div>
-              {/* Decorative border */}
-              <div className="absolute -inset-2 rounded-3xl border-2 border-cyan-500/30 -z-10" />
-              <div className="absolute -inset-4 rounded-3xl border border-cyan-500/20 -z-20" />
-              {/* Background glow */}
-              <div className="absolute -inset-8 bg-gradient-to-br from-cyan-500/20 to-teal-500/20 rounded-3xl blur-3xl -z-30" />
+            </div>
+              <figure className="order-3 relative w-full max-w-md group md:order-none md:max-w-[380px]">
+                <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-white/10 transition-colors duration-300 group-hover:border-teal-500/40">
+                  <Image
+                    src="/images/2.jpg"
+                    alt="Muhammad Haris Awan winning Track Winner at Alibaba Cloud AI Hackathon Pakistan 2026"
+                    fill
+                    sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 768px) 448px, (max-width: 1024px) 38vw, 380px"
+                    className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  />
+                </div>
+                <figcaption className="mt-3 flex flex-wrap items-center gap-2">
+                  <span className="inline-flex w-fit max-w-full items-center gap-2 rounded-full bg-cyan-500/20 text-cyan-300 px-3 py-1.5 text-xs font-semibold leading-snug">
+                    <i className="fas fa-cloud flex-shrink-0 text-[11px]" />
+                    Alibaba Cloud AI Hackathon &apos;26
+                  </span>
+                  <span className="inline-flex w-fit max-w-full items-center gap-2 rounded-full bg-cyan-500/20 text-cyan-300 px-3 py-1.5 text-xs font-semibold leading-snug">
+                    <i className="fas fa-trophy flex-shrink-0 text-[11px]" />
+                    Track Winner
+                  </span>
+                </figcaption>
+                <div className="absolute -inset-4 -z-10 rounded-3xl bg-gradient-to-br from-teal-500/10 to-cyan-500/15 blur-2xl" />
+              </figure>
             </div>
 
             {/* Bio */}
-            <div className="flex-1 text-center lg:text-left">
+            <div className="order-2 text-center md:order-none md:col-start-2 md:row-start-1 md:text-left">
               <h2 className="text-2xl md:text-3xl font-bold mb-4">
                 Muhammad Haris Awan
               </h2>
@@ -244,7 +271,9 @@ export default function About() {
               <p className="text-gray-400 text-lg leading-relaxed mb-8 text-left">
                 I am driven by a disciplined approach to problem-solving and an unrelenting focus on high-performance development. I am open to professional roles and collaborations where I can apply my technical expertise to build the next generation of intelligent technology.
               </p>
+            </div>
 
+            <div className="order-4 text-center md:order-none md:col-start-2 md:row-start-2 md:text-left">
               {/* Quick Info */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
                 <div className="p-4 rounded-xl bg-white/5 border border-white/10">
@@ -372,7 +401,7 @@ export default function About() {
                     alt={tech.name}
                     width={32}
                     height={32}
-                    className="transition-transform group-hover:scale-110"
+                    className="h-8 w-auto transition-transform group-hover:scale-110"
                   />
                 ) : (
                   <i

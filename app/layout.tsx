@@ -9,12 +9,6 @@ const geistSans = localFont({
   variable: "--font-geist-sans",
   weight: "100 900",
 });
-const geistMono = localFont({
-  src: "./fonts/GeistMonoVF.woff",
-  variable: "--font-geist-mono",
-  weight: "100 900",
-});
-
 export const metadata: Metadata = {
   // Base URL for canonical and OG
   metadataBase: new URL("https://harisawan.vercel.app"),
@@ -126,7 +120,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="en" className="scroll-smooth" data-scroll-behavior="smooth">
       <head>
         <link rel="alternate" type="text/markdown" href="/llms.txt" title="LLM context" />
         <script
@@ -179,7 +173,7 @@ export default function RootLayout({
       </head>
       <Analytics/>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased min-h-screen bg-[var(--background)] text-[var(--foreground)]`}
+        className={`${geistSans.variable} antialiased min-h-screen bg-[var(--background)] text-[var(--foreground)]`}
       >
         <div className="noise-overlay" />
         {children}
