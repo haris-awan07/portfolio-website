@@ -4,7 +4,7 @@ import { TbBrandFiverr } from "react-icons/tb";
 const socialLinks = [
   {
     icon: "fab fa-github",
-    href: "https://github.com/harisawan27",
+    href: "https://github.com/haris-awan07",
     label: "GitHub",
     hoverColor: "hover:text-white",
   },

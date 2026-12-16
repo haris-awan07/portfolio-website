@@ -32,7 +32,7 @@ const contactInfo = [
 const socialLinks = [
   {
     icon: "fab fa-github",
-    href: "https://github.com/harisawan27",
+    href: "https://github.com/haris-awan07",
     label: "GitHub",
     color: "hover:text-white hover:border-white",
   },

@@ -131,9 +131,9 @@ const whatIDo = [
 const socialLinks = [
   {
     icon: "fab fa-github",
-    href: "https://github.com/harisawan27",
+    href: "https://github.com/haris-awan07",
     label: "GitHub",
-    username: "@harisawan27",
+    username: "@haris-awan07",
     color: "hover:border-gray-400",
   },
   {

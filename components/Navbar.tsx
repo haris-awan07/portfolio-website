@@ -90,7 +90,7 @@ export default function Navbar() {
           ))}
           <li className="ml-3">
             <a
-              href="https://github.com/harisawan27"
+              href="https://github.com/haris-awan07"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 px-4 py-2.5 rounded-full font-medium text-sm bg-gradient-to-r from-cyan-500 to-teal-500 text-white hover:opacity-90 transition-opacity"
@@ -170,7 +170,7 @@ export default function Navbar() {
           </li>
           <li className="pt-3">
             <a
-              href="https://github.com/harisawan27"
+              href="https://github.com/haris-awan07"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2 px-5 py-3 rounded-full font-medium bg-gradient-to-r from-cyan-500 to-teal-500 text-white"

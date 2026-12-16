@@ -48,6 +48,8 @@ export const metadata: Metadata = {
     "Haris Awan Fiverr",
     "Haris Awan Karachi",
     "Haris Awan WEBXES",
+    "haris-awan07",
+    "Haris Awan GitHub",
     "Google ADK",
     "Freelance AI Engineer",
     "WEBXES LLC",
@@ -141,7 +143,7 @@ export default function RootLayout({
               description:
                 "Full-Stack AI Engineer building multi-agent systems in production, from intent routing and self-correcting agent loops to real-time streaming architectures.",
               sameAs: [
-                "https://github.com/harisawan27",
+                "https://github.com/haris-awan07",
                 "https://www.linkedin.com/in/m-haris-awan/",
                 "https://x.com/haris_awan07",
                 "https://www.facebook.com/profile.php?id=61558545486623",

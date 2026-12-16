@@ -89,7 +89,7 @@ A comprehensive guide for engineering students and professionals in humanoid rob
 ## Contact & Links
 
 - **Portfolio:** https://harisawan.vercel.app
-- **GitHub:** https://github.com/harisawan27
+- **GitHub:** https://github.com/haris-awan07
 - **LinkedIn:** https://www.linkedin.com/in/m-haris-awan/
 - **Fiverr:** https://www.fiverr.com/happy_haris
 - **X (Twitter):** https://x.com/haris_awan07
