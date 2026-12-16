@@ -31,6 +31,26 @@ interface Certificate {
 const certificates: Certificate[] = [
   {
     id: 1,
+    title: "Full Stack Development with MERN Certificate",
+    issuer: "DigiSkills Training Program",
+    date: "November 2026",
+    category: "Full-Stack Development",
+    file: "/my-certificates/DSTP Fullstack Development with MERN Certificate.pdf",
+    type: "pdf",
+    color: "from-emerald-500 to-cyan-500",
+  },
+  {
+    id: 2,
+    title: "UI/UX & Webflow Certificate",
+    issuer: "DigiSkills Training Program",
+    date: "November 2026",
+    category: "UI/UX Design",
+    file: "/my-certificates/DSTP UI UX and Webflow Certificate.pdf",
+    type: "pdf",
+    color: "from-purple-500 to-pink-500",
+  },
+  {
+    id: 3,
     title: "NASA Space Apps Challenge 2026 – Galactic Problem Solver",
     issuer: "NASA International Space Apps Challenge",
     date: "November 2026",
@@ -40,7 +60,7 @@ const certificates: Certificate[] = [
     color: "from-blue-600 via-indigo-500 to-cyan-400",
   },
   {
-    id: 2,
+    id: 4,
     title: "Alibaba Cloud AI Hackathon Pakistan 2026 - Certificate of Participation · National Final",
     issuer: "Alibaba Cloud",
     date: "October 2026",
@@ -50,7 +70,17 @@ const certificates: Certificate[] = [
     color: "from-amber-500 via-orange-500 to-red-500",
   },
   {
-    id: 3,
+    id: 5,
+    title: "5-Day AI Agents: Intensive Vibe Coding Course",
+    issuer: "Google",
+    date: "July 2026",
+    category: "Agentic AI",
+    file: "/my-certificates/5-Day AI Agents_ Intensive Vibe Coding Course.png",
+    type: "image",
+    color: "from-blue-500 to-cyan-500",
+  },
+  {
+    id: 6,
     title: "Data Analytics And Business Intelligence Certificate",
     issuer: "DigiSkills Training Program",
     date: "March 2026",
@@ -60,7 +90,7 @@ const certificates: Certificate[] = [
     color: "from-cyan-500 to-blue-500",
   },
   {
-    id: 4,
+    id: 7,
     title: "Startup Strategies And Entrepreneurship Certificate",
     issuer: "DigiSkills Training Program",
     date: "March 2026",
@@ -70,7 +100,7 @@ const certificates: Certificate[] = [
     color: "from-cyan-500 to-teal-500",
   },
   {
-    id: 5,
+    id: 8,
     title: "5-Day AI Agents Intensive Course",
     issuer: "Google",
     date: "December 2025",
@@ -80,7 +110,7 @@ const certificates: Certificate[] = [
     color: "from-blue-500 to-cyan-500",
   },
   {
-    id: 6,
+    id: 9,
     title: "TypeScript Operators Certificate",
     issuer: "Coursera",
     date: "May 2024",
@@ -90,7 +120,7 @@ const certificates: Certificate[] = [
     color: "from-cyan-500 to-teal-500",
   },
   {
-    id: 7,
+    id: 10,
     title: "AutoCAD Certificate",
     issuer: "DigiSkills Training Program",
     date: "May 2022",
@@ -100,7 +130,7 @@ const certificates: Certificate[] = [
     color: "from-red-500 to-orange-500",
   },
   {
-    id: 8,
+    id: 11,
     title: "Digital Marketing Certificate",
     issuer: "DigiSkills Training Program",
     date: "May 2022",
@@ -110,7 +140,7 @@ const certificates: Certificate[] = [
     color: "from-green-500 to-emerald-500",
   },
   {
-    id: 9,
+    id: 12,
     title: "Freelancing Certificate",
     issuer: "DigiSkills Training Program",
     date: "August 2020",
@@ -120,7 +150,7 @@ const certificates: Certificate[] = [
     color: "from-cyan-500 to-teal-500",
   },
   {
-    id: 10,
+    id: 13,
     title: "Graphic Design Certificate",
     issuer: "DigiSkills Training Program",
     date: "August 2020",
