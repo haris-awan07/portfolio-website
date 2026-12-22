@@ -53,7 +53,7 @@ export default function PdfThumbnail({ url, alt, className = "" }: PdfThumbnailP
   }
 
   return (
-    <div className={`relative overflow-hidden bg-white ${className}`}>
+    <div role="img" aria-label={alt} className={`relative overflow-hidden bg-white ${className}`}>
       {loading && (
         <div className="absolute inset-0 flex items-center justify-center bg-gray-100 z-10">
           <div className="w-8 h-8 border-2 border-cyan-500 border-t-transparent rounded-full animate-spin" />

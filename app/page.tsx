@@ -227,13 +227,13 @@ export default function Home() {
                 <span className="gradient-text">Technology</span>
               </h2>
               <p className="text-gray-400 text-lg leading-relaxed mb-6">
-                I'm a Full-Stack AI Engineer based in Karachi. I build AI assistants, multi-agent systems, websites and full-stack web apps in English and Urdu, using Next.js, React, FastAPI and Gemini, and I take them from first idea to live product.
+                I&apos;m a Full-Stack AI Engineer based in Karachi. I build AI assistants, multi-agent systems, websites and full-stack web apps in English and Urdu, using Next.js, React, FastAPI and Gemini, and I take them from first idea to live product.
               </p>
               <p className="text-gray-400 text-lg leading-relaxed mb-6">
                 My project Mashwara AI won the Urdu &amp; Regional Language Tech track at the Alibaba Cloud AI Hackathon Pakistan 2026. I also built Morph OS, which turns plain-language requests into working React apps and earned Silver Tier at Google AI Seekho 2026.
               </p>
               <p className="text-gray-400 text-lg leading-relaxed mb-8">
-                I run WEBXES LLC, a US-registered software studio, and study Agentic AI Engineering at GIAIC. I'm available for freelance projects and AI engineering roles.
+                I run WEBXES LLC, a US-registered software studio, and study Agentic AI Engineering at GIAIC. I&apos;m available for freelance projects and AI engineering roles.
               </p>
 
               {/* Highlights */}

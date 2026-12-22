@@ -35,7 +35,7 @@ export default function Navbar() {
     if (typeof document !== "undefined") document.documentElement.setAttribute("data-theme", next);
     try {
       localStorage.setItem("site-theme", next);
-    } catch (e) {}
+    } catch {}
   };
 
   const toggleMenu = () => setIsOpen(!isOpen);
