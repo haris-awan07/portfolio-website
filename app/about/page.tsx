@@ -45,9 +45,9 @@ const techStack = [
 const timeline = [
   {
     year: "2026",
-    title: "Alibaba Cloud AI Hackathon Pakistan & Google AI Seekho Winner",
+    title: "Alibaba Cloud AI Hackathon Track Winner & Google AI Seekho Silver Tier",
     description:
-      "Won the Urdu & Regional Language Tech Track at Pakistan's largest-ever AI hackathon (Alibaba Cloud AI Hackathon Pakistan 2026) with Mashwara AI, earning $2,000 + $1,000 cloud credits and recognition across Bano Qabil & Alkhidmat Foundation. Also secured Silver Tier Winner in Google AI Seekho 2026 with Morph OS.",
+      "Won the Urdu & Regional Language Tech Track at the Alibaba Cloud AI Hackathon Pakistan 2026, Pakistan's largest AI hackathon, with Mashwara AI, earning $2,000 cash + $1,000 in cloud credits and recognition from Bano Qabil & Alkhidmat Foundation. Also earned Silver Tier in Google AI Seekho 2026 with Morph OS.",
     type: "award",
     icon: "fas fa-trophy",
   },
@@ -55,7 +55,7 @@ const timeline = [
     year: "2026 - Present",
     title: "Full-Stack AI Engineer at WEBXES LLC",
     description:
-      "Engineer Agentic AI workflows, LLM-powered features, and full-stack client products using Next.js, FastAPI, React, and modern AI tooling. Designed and built webxes.com, achieving Lighthouse scores of 98 Performance, 95 Accessibility, 100 Best Practices, and 100 SEO.",
+      "Lead product and engineering at a US-registered software studio, building agentic AI workflows, LLM-powered features, websites, and full-stack web apps with Next.js, FastAPI, and React. Designed and built webxes.com, achieving Lighthouse scores of 98 Performance, 95 Accessibility, 100 Best Practices, and 100 SEO.",
     type: "work",
     icon: "fas fa-rocket",
   },
@@ -83,16 +83,6 @@ const timeline = [
     type: "education",
     icon: "fas fa-graduation-cap",
   },
-];
-
-const skills = [
-  { name: "Frontend Development", level: 92 },
-  { name: "Backend Development", level: 85 },
-  { name: "Spec-Driven Development", level: 88 },
-  { name: "AI/ML & OpenAI SDK", level: 80 },
-  { name: "UI/UX Design", level: 88 },
-  { name: "Python Programming", level: 82 },
-  { name: "Database Management", level: 78 },
 ];
 
 const whatIDo = [
@@ -243,12 +233,12 @@ export default function About() {
                 Full-Stack AI Engineer
               </p>
                 <p className="text-gray-400 text-lg leading-relaxed mb-6 text-left">
-                  I am a Full-Stack AI Engineer based in Karachi building award-winning agentic AI systems in production. I specialize in multi-agent orchestration, RAG pipelines, autonomous code generation, intelligent decision systems, and real-time streaming architectures using Next.js, FastAPI, Google ADK, and OpenAI Agent SDK.
+                  I am a Full-Stack AI Engineer based in Karachi, building award-winning agentic AI systems, websites and full-stack web apps in English and Urdu. I specialize in multi-agent orchestration, RAG pipelines, autonomous code generation, intelligent decision systems, and real-time streaming architectures using Next.js, React, FastAPI, and Gemini.
                 </p>
 
               <div className="text-gray-400 mb-6">
                   <p className="mb-4 text-left">
-                    I am the creator of <span className="font-bold text-white">Mashwara AI</span> (Track Winner at the Alibaba Cloud AI Hackathon Pakistan 2026 — Pakistan&apos;s largest AI hackathon) and <span className="font-bold text-white">Morph OS</span> (Silver Tier Winner at Google AI Seekho 2026). Currently advancing my skills at the <span className="font-bold">Governor Initiative of Artificial Intelligence Course (GIAIC)</span> while spearheading the architecture and deployment of agentic AI workflows and client products at <span className="font-bold">WEBXES LLC</span>.
+                    I am the creator of <span className="font-bold text-white">Mashwara AI</span> (Track Winner at the Alibaba Cloud AI Hackathon Pakistan 2026 — Pakistan&apos;s largest AI hackathon) and <span className="font-bold text-white">Morph OS</span> (Silver Tier at Google AI Seekho 2026). I run <span className="font-bold">WEBXES LLC</span>, a US-registered software studio focused on AI assistants, automation, websites and web apps, and study Agentic AI Engineering at the <span className="font-bold">Governor Initiative of Artificial Intelligence Course (GIAIC)</span>.
                   </p>
               </div>
 
@@ -269,7 +259,7 @@ export default function About() {
               </ul>
 
               <p className="text-gray-400 text-lg leading-relaxed mb-8 text-left">
-                I am driven by a disciplined approach to problem-solving and an unrelenting focus on high-performance development. I am open to professional roles and collaborations where I can apply my technical expertise to build the next generation of intelligent technology.
+                I care about building AI that works beyond the demo: clear to use, reliable, and built around a real problem. I am available for freelance projects and AI engineering roles.
               </p>
             </div>
 
@@ -340,37 +330,6 @@ export default function About() {
                 </div>
                 <h3 className="font-semibold mb-2">{item.title}</h3>
                 <p className="text-sm text-gray-400">{item.description}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Skills Section */}
-      <section className="relative py-12 sm:py-20 px-4 sm:px-6">
-        <div className="container mx-auto max-w-6xl">
-          <div className="text-center mb-16">
-            <h2 className="section-title">
-              My <span className="gradient-text">Skills</span>
-            </h2>
-            <p className="section-subtitle">
-              Proficiency levels in various technologies and domains
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-            {skills.map((skill, index) => (
-              <div key={index} className="group">
-                <div className="flex justify-between items-center mb-3">
-                  <span className="font-medium">{skill.name}</span>
-                  <span className="text-cyan-400">{skill.level}%</span>
-                </div>
-                <div className="skill-bar">
-                  <div
-                    className="skill-bar-fill"
-                    style={{ width: `${skill.level}%` }}
-                  />
-                </div>
               </div>
             ))}
           </div>

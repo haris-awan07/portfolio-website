@@ -66,8 +66,8 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-[var(--foreground-secondary)] mb-6 max-w-md leading-relaxed">
-              Full-Stack AI Engineer building intelligent multi-agent systems in production.
-              scalable digital solutions. Let&apos;s create something amazing together.
+              Full-Stack AI Engineer building AI assistants, websites and full-stack web apps.
+              Available for freelance projects and AI engineering roles.
             </p>
             <div className="flex items-center gap-4">
               {socialLinks.map((social) => (

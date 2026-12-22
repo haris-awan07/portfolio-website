@@ -93,10 +93,6 @@ const highlights = [
     text: "Create AI agents using OpenAI tools and Python",
   },
   {
-    icon: "fas fa-paint-brush",
-    text: "Design intuitive and visually appealing UI/UX interfaces",
-  },
-  {
     icon: "fas fa-database",
     text: "Develop interactive frontends and scalable backend systems",
   },
@@ -231,10 +227,13 @@ export default function Home() {
                 <span className="gradient-text">Technology</span>
               </h2>
               <p className="text-gray-400 text-lg leading-relaxed mb-6">
-                I am a Full-Stack AI Engineer based in Karachi. I specialize in building multi-agent systems in production, from intent routing and self-correcting agent loops to real-time streaming architectures, using Next.js, FastAPI, Google ADK, and OpenAI Agent SDK.
+                I'm a Full-Stack AI Engineer based in Karachi. I build AI assistants, multi-agent systems, websites and full-stack web apps in English and Urdu, using Next.js, React, FastAPI and Gemini, and I take them from first idea to live product.
+              </p>
+              <p className="text-gray-400 text-lg leading-relaxed mb-6">
+                My project Mashwara AI won the Urdu &amp; Regional Language Tech track at the Alibaba Cloud AI Hackathon Pakistan 2026. I also built Morph OS, which turns plain-language requests into working React apps and earned Silver Tier at Google AI Seekho 2026.
               </p>
               <p className="text-gray-400 text-lg leading-relaxed mb-8">
-                Currently, I am advancing my skills at the Governor Initiative of Artificial Intelligence Course (GIAIC), focusing on building autonomous agents. I also spearhead the architecture and deployment of multi-agent generative workspaces and intelligent decision engines at WEBXES LLC.
+                I run WEBXES LLC, a US-registered software studio, and study Agentic AI Engineering at GIAIC. I'm available for freelance projects and AI engineering roles.
               </p>
 
               {/* Highlights */}
